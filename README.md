@@ -1,0 +1,1 @@
+I used generative AI to help me generate my HTML code, and then I made a few edits to the color and positioning of a few widgets in order to fit the project requirements.
